@@ -2,29 +2,29 @@
   "cliente": "MCI Imobiliária",
   "cor": "#EEAD2D",
   "letra": "MCI",
-  "atualizado": "18/12/2026",
+  "atualizado": "19/12/2026",
   "meta": {
     "cplBom": 10.0,
     "cplMedio": 18.0,
     "d1": {
-      "spend": 15.95,
+      "spend": 15.96,
       "leads": 4,
       "cpl": 3.99
     },
     "d7": {
-      "spend": 49.49,
+      "spend": 49.55,
       "leads": 9,
-      "cpl": 5.5
+      "cpl": 5.51
     },
     "d14": {
-      "spend": 49.49,
+      "spend": 49.55,
       "leads": 9,
-      "cpl": 5.5
+      "cpl": 5.51
     },
     "d30": {
-      "spend": 280.8,
+      "spend": 280.86,
       "leads": 74,
-      "cpl": 3.79
+      "cpl": 3.8
     }
   },
   "google": {
