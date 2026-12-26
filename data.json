@@ -7,24 +7,24 @@
     "cplBom": 10.0,
     "cplMedio": 18.0,
     "d1": {
-      "spend": 12.29,
-      "leads": 7,
-      "cpl": 1.76
+      "spend": 11.13,
+      "leads": 5,
+      "cpl": 2.23
     },
     "d7": {
-      "spend": 88.13,
-      "leads": 20,
-      "cpl": 4.41
+      "spend": 85.91,
+      "leads": 24,
+      "cpl": 3.58
     },
     "d14": {
-      "spend": 137.68,
-      "leads": 29,
-      "cpl": 4.75
+      "spend": 148.81,
+      "leads": 34,
+      "cpl": 4.38
     },
     "d30": {
-      "spend": 203.48,
-      "leads": 51,
-      "cpl": 3.99
+      "spend": 196.01,
+      "leads": 52,
+      "cpl": 3.77
     }
   },
   "google": {
